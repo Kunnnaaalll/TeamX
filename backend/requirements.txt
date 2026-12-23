@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pymongo[srv]
+dnspython
+certifi
+python-socketio
+python-dotenv
+bcrypt
+pyjwt
+pydantic
+email-validator
+google-genai
+python-multipart
+pypdf
